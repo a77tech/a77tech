@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="Alfonso Ara. TecnologIA">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<rect width="1200" height="260" rx="12" fill="#0E0F11"/>
+<text x="64" y="132" font-size="60" font-weight="600" letter-spacing="-1" fill="#F2EEE6">Alfonso Ara</text>
+<text x="66" y="180" font-size="24" fill="#A9AEB6">Tecnolog<tspan fill="#FFB000" font-weight="600">IA</tspan>.</text>
+<g transform="translate(964 71)">
+<g fill="#F2EEE6">
+<polygon points="10,98 34,22 46,22 70,98 57,98 40,44.2 23,98"/>
+<polygon points="70,22 118,22 94,98 81,98 100.9,35 70,35"/>
+<polygon points="122,22 170,22 146,98 133,98 152.9,35 122,35"/>
+</g>
+<rect x="33" y="70" width="14" height="9" fill="#FFB000"/>
+</g>
+</svg>
